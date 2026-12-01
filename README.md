@@ -28,29 +28,6 @@ sri-diego/
 
 ---
 
-## 📊 Información del repositorio
-
-- 🌿 **Rama principal:** `main` (1 rama, sin etiquetas).
-- 🔁 **Commits:** 52.
-- ⭐ **Estrellas:** 1.
-- 👥 **Colaboradores:** 1 (Colladin).
-- 🔓 **Visibilidad:** pública.
-
----
-
-## 🚀 Cómo usar este repositorio
-
-```bash
-# Clonar el repositorio
-git clone https://github.com/Colladin/sri-diego.git
-cd sri-diego
-
-# Actualizar la copia local
-git pull origin main
-```
-
----
-
 ## 📚 ¿Qué es SRI?
 
 **SRI** corresponde a la asignatura de **Servicios de Red e Internet**, en la que se trabajan contenidos como:
